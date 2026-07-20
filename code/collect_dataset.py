@@ -1,19 +1,3 @@
-"""
-collect_dataset.py
-
-Collects official brand data for the Brand Impersonation Detection project.
-
-For every brand in brands.csv, this script:
-    1. Opens the official website with Playwright
-    2. Saves a full homepage screenshot -> dataset/official/<brand>/homepage.png
-    3. Extracts and saves the favicon             -> dataset/official/<brand>/favicon.png
-    4. Extracts the page <title>
-    5. Saves all metadata (title, domain, favicon url) -> dataset/official/<brand>/meta.json
-
-Run:
-    python collect_dataset.py
-"""
-
 import csv
 import json
 import os

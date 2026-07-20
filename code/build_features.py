@@ -1,24 +1,3 @@
-"""
-build_features.py
-
-Computes the full feature vector for every sample (genuine official homepages
-AND synthetic impersonation samples), comparing each against its claimed
-brand's official reference data.
-
-Features computed per sample:
-    - screenshot_sim : CLIP cosine similarity of homepage screenshots
-    - favicon_sim     : perceptual hash similarity of favicons
-    - title_sim       : text similarity of page titles
-    - domain_sim      : string similarity of domains
-
-Output:
-    dataset/features.csv
-    Columns: brand, sample_id, screenshot_sim, favicon_sim, title_sim,
-             domain_sim, label
-
-Run:
-    python build_features.py
-"""
 
 import csv
 import json

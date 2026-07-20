@@ -1,31 +1,3 @@
-"""
-evaluate_model.py
-
-Properly evaluates the classifier the way it will actually behave in the
-real world, avoiding two common mistakes:
-
-    1. DATA LEAKAGE: if we split train/test by random ROW, the same brand
-       (e.g. Amazon) can appear in both the training set and the test set.
-       The model then partly "already knows" that brand when it's tested,
-       making the evaluation look better than it really is.
-
-       Fix: LEAVE-ONE-BRAND-OUT cross-validation. For every brand, we train
-       on ALL OTHER brands and test only on that one held-out brand, then
-       combine the results across every brand. No brand is ever in both
-       train and test at the same time.
-
-    2. TRUSTING THE DEFAULT 0.5 THRESHOLD BLINDLY: the model outputs a
-       probability (e.g. "73% genuine"), and by default anything above 50%
-       is called "genuine." But for a security tool, missing a real
-       impersonation attempt (a false negative) is usually worse than
-       incorrectly flagging a genuine site (a false positive). This script
-       shows precision/recall at several thresholds so you can choose one
-       on purpose, instead of accepting 0.5 by default.
-
-Run:
-    python evaluate_model.py
-"""
-
 import os
 
 import pandas as pd

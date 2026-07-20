@@ -1,24 +1,3 @@
-"""
-analyze_features.py
-
-Answers the question: "How good is EACH signal alone at telling genuine
-from impersonation, before we combine them into one model?"
-
-For every feature (screenshot_sim, favicon_sim, title_sim, domain_sim), this
-script:
-    1. Prints the average score for genuine vs. impersonation samples
-    2. Computes an AUC score (0.5 = useless, 1.0 = perfect) for that single
-       feature acting alone as a classifier
-    3. Plots a distribution chart showing where genuine vs. fake scores
-       cluster for that feature
-
-Output:
-    dataset/feature_analysis.png   (one chart per signal)
-    Printed summary table in the terminal
-
-Run:
-    python analyze_features.py
-"""
 
 import os
 

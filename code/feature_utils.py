@@ -1,19 +1,3 @@
-"""
-feature_utils.py
-
-Reusable, brand-agnostic feature extraction functions used across the project:
-
-    - favicon_similarity(path_a, path_b)      -> 0.0 (different) to 1.0 (identical)
-    - title_similarity(title_a, title_b)      -> 0.0 to 1.0
-    - domain_similarity(domain_a, domain_b)   -> 0.0 to 1.0
-    - clip_similarity(embedding_a, embedding_b) -> 0.0 to 1.0
-
-These are imported by compare.py and (later) detector.py so the scoring logic
-lives in exactly one place.
-
-Requires:
-    pip install imagehash pillow python-Levenshtein numpy
-"""
 
 from urllib.parse import urlparse
 

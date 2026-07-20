@@ -1,21 +1,3 @@
-"""
-detector.py
-
-The final, production-facing brand impersonation detector.
-
-Given a URL, this script:
-    1. Takes a live screenshot of the site (Playwright)
-    2. Extracts its favicon, title, and domain
-    3. Generates a CLIP embedding of the screenshot
-    4. Finds the most visually similar official brand (nearest embedding)
-    5. Computes the full 4-signal feature vector against that brand
-    6. Runs the trained classifier to predict Genuine vs. Impersonation
-    7. Prints a clean, boss-friendly result — no raw similarity scores shown
-
-Run:
-    python detector.py https://www.amazon.in
-    python detector.py https://goog1e-login.xyz
-"""
 
 import json
 import os

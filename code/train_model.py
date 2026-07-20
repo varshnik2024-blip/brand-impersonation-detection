@@ -1,17 +1,3 @@
-"""
-train_model.py
-
-Trains a classifier on dataset/features.csv to distinguish genuine websites
-from brand-impersonation attempts, using the 4 similarity signals:
-    screenshot_sim, favicon_sim, title_sim, domain_sim
-
-Saves the trained model to models/detector_model.pkl so detector.py can load
-it later for real-time predictions.
-
-Run:
-    python train_model.py
-"""
-
 import os
 
 import joblib

@@ -1,22 +1,3 @@
-"""
-generate_suspicious_samples.py
-
-Generates synthetic "brand impersonation" samples for training/testing,
-entirely offline — no real phishing sites are visited or scraped.
-
-For every official brand, this creates N fake variants under:
-    dataset/suspicious/<brand>_fake_<i>/
-        homepage.png   (visually distorted copy of the real homepage)
-        favicon.png    (visually distorted copy of the real favicon)
-        meta.json      (typosquat domain + altered title)
-
-This gives us paired genuine-vs-impersonation data to engineer features from
-and train a classifier on, without touching any external dataset.
-
-Run:
-    python generate_suspicious_samples.py
-"""
-
 import json
 import os
 import random

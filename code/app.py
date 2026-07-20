@@ -1,21 +1,4 @@
-"""
-app.py
 
-FastAPI backend for the Brand Impersonation Detection system.
-
-Loads all models/reference data ONCE at startup, then serves fast
-predictions for any number of incoming requests.
-
-Run:
-    uvicorn app:app --reload
-
-Then open:
-    http://127.0.0.1:8000/docs   (interactive API docs)
-
-Endpoints:
-    GET  /health          -> simple health check
-    POST /detect           -> { "url": "https://..." } -> prediction result
-"""
 
 from contextlib import asynccontextmanager
 
