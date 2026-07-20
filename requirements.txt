@@ -1,0 +1,8 @@
+imagehash
+python-Levenshtein
+scikit-learn
+pandas
+joblib
+fastapi
+uvicorn 
+matplotlib

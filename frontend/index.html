@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand Guard — Impersonation Scanner</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #F7F8FA;
+    --panel: #FFFFFF;
+    --panel-border: #E3E7EC;
+    --text: #14181F;
+    --muted: #6B7280;
+    --accent: #0F9E92;
+    --accent-dim: #CFF1EC;
+    --safe: #16A34A;
+    --safe-dim: #DCFCE7;
+    --danger: #DC2626;
+    --danger-dim: #FEE2E2;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background:
+      radial-gradient(circle at 20% -10%, #E6F7F5 0%, transparent 45%),
+      radial-gradient(circle at 100% 10%, #EDF6EE 0%, transparent 40%),
+      var(--bg);
+    color: var(--text);
+    font-family: 'Inter', system-ui, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 16px;
+  }
+
+  .wrap {
+    width: 100%;
+    max-width: 640px;
+  }
+
+  .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--accent);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+
+  .eyebrow .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 4px rgba(79, 209, 197, 0.15);
+  }
+
+  h1 {
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.15;
+    margin: 0 0 10px;
+    letter-spacing: -0.01em;
+  }
+
+  h1 span {
+    color: var(--muted);
+    font-weight: 500;
+  }
+
+  .sub {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0 0 32px;
+    max-width: 50ch;
+  }
+
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--panel-border);
+    border-radius: 14px;
+    padding: 24px;
+  }
+
+  .input-row {
+    display: flex;
+    gap: 10px;
+  }
+
+  input[type="text"] {
+    flex: 1;
+    background: #F1F3F5;
+    border: 1px solid var(--panel-border);
+    border-radius: 9px;
+    padding: 14px 16px;
+    color: var(--text);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.15s ease;
+    min-width: 0;
+  }
+
+  input[type="text"]::placeholder {
+    color: #9CA3AF;
+  }
+
+  input[type="text"]:focus {
+    border-color: var(--accent);
+  }
+
+  button#scanBtn {
+    background: var(--accent);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 9px;
+    padding: 0 22px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: filter 0.15s ease, transform 0.05s ease;
+  }
+
+  button#scanBtn:hover { filter: brightness(1.08); }
+  button#scanBtn:active { transform: scale(0.98); }
+
+  button#scanBtn:disabled {
+    background: #E5E7EB;
+    color: var(--muted);
+    cursor: not-allowed;
+  }
+
+  button#scanBtn:focus-visible,
+  input[type="text"]:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .hint {
+    color: #9CA3AF;
+    font-size: 12px;
+    margin: 10px 2px 0;
+    font-family: 'IBM Plex Mono', monospace;
+  }
+
+  /* Scanning state */
+  .scan-line {
+    height: 2px;
+    width: 100%;
+    margin-top: 20px;
+    background: var(--panel-border);
+    border-radius: 2px;
+    overflow: hidden;
+    display: none;
+    position: relative;
+  }
+
+  .scan-line.active { display: block; }
+
+  .scan-line::after {
+    content: "";
+    position: absolute;
+    top: 0; left: -40%;
+    width: 40%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, var(--accent), transparent);
+    animation: sweep 1.1s ease-in-out infinite;
+  }
+
+  @keyframes sweep {
+    0%   { left: -40%; }
+    100% { left: 100%; }
+  }
+
+  .status-line {
+    display: none;
+    align-items: center;
+    gap: 8px;
+    margin-top: 14px;
+    color: var(--muted);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px;
+  }
+  .status-line.active { display: flex; }
+
+  /* Result card */
+  .result {
+    display: none;
+    margin-top: 20px;
+    border-radius: 12px;
+    padding: 20px 22px;
+    border: 1px solid var(--panel-border);
+    background: #F9FAFB;
+  }
+  .result.active { display: block; animation: rise 0.25s ease; }
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(6px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .result.safe   { border-color: var(--safe-dim); background: var(--safe-dim); }
+  .result.danger { border-color: var(--danger-dim); background: var(--danger-dim); }
+
+  .verdict-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .verdict {
+    font-size: 19px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .verdict .badge {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .safe   .badge { background: var(--safe); }
+  .danger .badge { background: var(--danger); }
+  .safe   .verdict { color: var(--safe); }
+  .danger .verdict { color: var(--danger); }
+
+  .confidence-pill {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    padding: 5px 10px;
+    border-radius: 100px;
+    background: rgba(0,0,0,0.05);
+    color: var(--muted);
+  }
+
+  .fields {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    row-gap: 10px;
+    column-gap: 18px;
+    font-size: 14px;
+  }
+
+  .fields dt {
+    color: var(--muted);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding-top: 2px;
+  }
+
+  .fields dd {
+    margin: 0;
+    word-break: break-all;
+    font-weight: 500;
+  }
+
+  .error {
+    display: none;
+    margin-top: 20px;
+    border-radius: 12px;
+    padding: 16px 20px;
+    border: 1px solid var(--danger-dim);
+    background: var(--danger-dim);
+    color: #B91C1C;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .error.active { display: block; }
+
+  footer {
+    margin-top: 24px;
+    text-align: center;
+    color: #9CA3AF;
+    font-size: 12px;
+    font-family: 'IBM Plex Mono', monospace;
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="eyebrow"><span class="dot"></span>BRAND IMPERSONATION SCANNER</div>
+  <h1>Is this site really <span>who it says it is?</span></h1>
+  <p class="sub">Paste a website URL. We compare its screenshot, favicon, title, and domain against known official brands to flag impersonation attempts.</p>
+
+  <div class="panel">
+    <div class="input-row">
+      <input type="text" id="urlInput" placeholder="e.g. https://www.amazon.in" autocomplete="off" spellcheck="false">
+      <button id="scanBtn">Check Website</button>
+    </div>
+    <div class="hint">Press Enter or click Check Website to scan</div>
+
+    <div class="scan-line" id="scanLine"></div>
+    <div class="status-line" id="statusLine">
+      <span id="statusText">Capturing homepage screenshot…</span>
+    </div>
+
+    <div class="result" id="result">
+      <div class="verdict-row">
+        <div class="verdict"><span class="badge"></span><span id="verdictText"></span></div>
+        <div class="confidence-pill" id="confidencePill"></div>
+      </div>
+      <dl class="fields">
+        <dt>Website</dt><dd id="fieldWebsite"></dd>
+        <dt>Matched brand</dt><dd id="fieldBrand"></dd>
+      </dl>
+    </div>
+
+    <div class="error" id="errorBox"></div>
+  </div>
+
+  <footer>LOCAL SCAN &middot; RUNS AGAINST YOUR LOCAL API AT 127.0.0.1:8000</footer>
+</div>
+
+<script>
+  const API_URL = "http://127.0.0.1:8000/detect";
+
+  const urlInput = document.getElementById("urlInput");
+  const scanBtn = document.getElementById("scanBtn");
+  const scanLine = document.getElementById("scanLine");
+  const statusLine = document.getElementById("statusLine");
+  const statusText = document.getElementById("statusText");
+  const result = document.getElementById("result");
+  const errorBox = document.getElementById("errorBox");
+  const verdictText = document.getElementById("verdictText");
+  const confidencePill = document.getElementById("confidencePill");
+  const fieldWebsite = document.getElementById("fieldWebsite");
+  const fieldBrand = document.getElementById("fieldBrand");
+
+  const statusMessages = [
+    "Capturing homepage screenshot…",
+    "Comparing visual signature…",
+    "Checking favicon & domain…",
+    "Running classifier…",
+  ];
+
+  let statusInterval = null;
+
+  function startScanningUI() {
+    result.classList.remove("active", "safe", "danger");
+    errorBox.classList.remove("active");
+    scanLine.classList.add("active");
+    statusLine.classList.add("active");
+    scanBtn.disabled = true;
+    scanBtn.textContent = "Scanning…";
+
+    let i = 0;
+    statusText.textContent = statusMessages[0];
+    statusInterval = setInterval(() => {
+      i = (i + 1) % statusMessages.length;
+      statusText.textContent = statusMessages[i];
+    }, 1400);
+  }
+
+  function stopScanningUI() {
+    clearInterval(statusInterval);
+    scanLine.classList.remove("active");
+    statusLine.classList.remove("active");
+    scanBtn.disabled = false;
+    scanBtn.textContent = "Check Website";
+  }
+
+  function showResult(data) {
+    const isGenuine = data.prediction.toLowerCase().includes("genuine");
+    result.classList.add("active", isGenuine ? "safe" : "danger");
+    verdictText.textContent = data.prediction;
+    confidencePill.textContent = "Confidence: " + data.confidence;
+    fieldWebsite.textContent = data.website;
+    fieldBrand.textContent = data.brand;
+  }
+
+  function showError(message) {
+    errorBox.classList.add("active");
+    errorBox.textContent = message;
+  }
+
+  async function runScan() {
+    const rawUrl = urlInput.value.trim();
+    if (!rawUrl) {
+      showError("Enter a website URL first.");
+      return;
+    }
+
+    startScanningUI();
+
+    try {
+      const response = await fetch(API_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ url: rawUrl }),
+      });
+
+      const data = await response.json();
+
+      if (!response.ok) {
+        throw new Error(data.detail || "Something went wrong while scanning this site.");
+      }
+
+      showResult(data);
+    } catch (err) {
+      showError(
+        "Couldn't complete the scan. Make sure the API is running (uvicorn app:app --reload) at 127.0.0.1:8000, then try again. " +
+        "Details: " + err.message
+      );
+    } finally {
+      stopScanningUI();
+    }
+  }
+
+  scanBtn.addEventListener("click", runScan);
+  urlInput.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") runScan();
+  });
+</script>
+
+</body>
+</html>
