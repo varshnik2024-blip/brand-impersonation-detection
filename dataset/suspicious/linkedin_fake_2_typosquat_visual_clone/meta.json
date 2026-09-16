@@ -1,0 +1,16 @@
+{
+  "brand_impersonated": "linkedin",
+  "visual_source_brand": "linkedin",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "linkedin.com",
+  "domain": "iinkedin.com",
+  "url": "https://iinkedin.com",
+  "title": "Linkedin - Verify Your Account",
+  "visible_text": "Linkedin Security Alert: We noticed unusual activity. Please verify your identity to keep your account safe.",
+  "form_actions": [
+    "https://iinkedin.com/uas/login-submit",
+    "https://iinkedin.com/uas/login-submit"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

@@ -1,0 +1,13 @@
+{
+  "brand_impersonated": "dropbox",
+  "visual_source_brand": "dropbox",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "dropbox.com",
+  "domain": "dro-pbox.top",
+  "url": "https://dro-pbox.top",
+  "title": "Welcome to Dropbox - Confirm Details",
+  "visible_text": "Dropbox Customer Portal. Please log in to manage your account and view recent activity.",
+  "form_actions": [],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

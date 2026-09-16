@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "flipkart",
+  "visual_source_brand": "spotify",
+  "attack_type": "cross_brand_asset_reuse",
+  "real_domain": "flipkart.com",
+  "domain": "flipkart-login.xyz",
+  "url": "https://flipkart-login.xyz",
+  "title": "Flipkart Sign In - Security Check",
+  "visible_text": "Your Flipkart account requires action. Confirm your details below to avoid suspension.",
+  "form_actions": [
+    "https://flipkart-login.xyz"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "SBI",
+  "visual_source_brand": "SBI",
+  "attack_type": "idn_homograph",
+  "real_domain": "onlinesbi.sbi",
+  "domain": "xn--onlinsbi-g8g.sbi",
+  "url": "https://xn--onlinsbi-g8g.sbi",
+  "title": "Sbi - Verify Your Account",
+  "visible_text": "Sbi Security Alert: We noticed unusual activity. Please verify your identity to keep your account safe.",
+  "form_actions": [
+    "https://xn--onlinsbi-g8g.sbi"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

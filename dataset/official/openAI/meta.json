@@ -2,7 +2,11 @@
   "brand": "openAI",
   "domain": "openai.com",
   "url": "https://openai.com",
-  "title": "Just a moment...",
-  "favicon_url": "https://openai.com/favicon.ico",
-  "favicon_saved": true
+  "title": "OpenAI | Research & Deployment",
+  "favicon_url": "https://openai.com/favicon.svg",
+  "favicon_saved": true,
+  "visible_text": "Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) OpenAI | Research & Deployment What can I help with? Message ChatGPT Quiz me on vocabulary Plan a surf trip to Costa Rica in August India stock market today Explica por qu\u00e9 el ma\u00edz palomitas explota Teach me Mahjong for beginners Find hiking boots for wide feet Explain this code Was mach ich in Berlin wenn es regnet? What are some outdoor markets in Mexico City? R\u00e9digez une note de remerciement Recommend an easy potluck dish \u30cf\u30fc\u30d5\u30de\u30e9\u30bd\u30f3\u306e\u30c8\u30ec\u30fc\u30cb\u30f3\u30b0\u3092\u624b\u4f1d\u3063\u3066\u304f\u3060\u3055\u3044 Help me improve this job description Write a Python script Draw a picture of a mini aussie as a diver Travel pillow that actually works Translate this recipe into Greek Rank dog breeds for a small apartment \u697d\u3057\u3044\u30c7\u30a3\u30ca\u30fc\u30d1\u30fc\u30c6\u30a3\u30fc\u306e\u8a08\u753b\u3092\u624b\u4f1d\u3063\u3066\u304f\u3060\u3055\u3044 Explain paradiddles for me Quais s\u00e3o as chances de Portugal na Euro 2024? Compare business strategies for transitioning from budget to luxury Teach me to negotiate Sugiere actividades divertidas para una familia que visita San Francisco Plan an itinerary for teens in Hong Kong Show me the F1 racing schedule Design a database schema Japan yen exchange rate Help me build a budget Kritisiere meine Kurzgeschichte Find gentle lower back stretches New restaurant openings in NYC Help me pick a halloween costume Write a polite rejection email Generate fantasy football team names Elabore um calend\u00e1rio de conte\u00fado para redes sociais Explique a turbul\u00eancia em avi\u00f5es Brainstorm domain names Global breaking news today \u9762\u63a5\u306e\u8cea\u554f\u3092\u4e00\u7dd2\u306b\u8003\u3048\u3066\u304f\u3060\u3055\u3044 Summarize my meeting notes Explique a turbul\u00eancia em avi\u00f5es Plan a college tour Write a SQL Query Help me with gift ideas for my dad R\u00e9digez un email pour un devis de r\u00e9paration Troubleshoot my printer set-up Write a thank-you note Help me debug this code Crea un entrenamiento de movilidad Brainstorm podcast episode ideas Review my argument for a debate New space exploration plans Best cricket bat for beginners Rank e-bikes for daily ",
+  "form_actions": [
+    "https://openai.com"
+  ]
 }

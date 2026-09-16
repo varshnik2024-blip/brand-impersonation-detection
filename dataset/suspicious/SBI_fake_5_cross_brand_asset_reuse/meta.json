@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "SBI",
+  "visual_source_brand": "apple",
+  "attack_type": "cross_brand_asset_reuse",
+  "real_domain": "onlinesbi.sbi",
+  "domain": "onli-nesbi.support",
+  "url": "https://onli-nesbi.support",
+  "title": "Sbi Customer Support Login",
+  "visible_text": "Your Sbi account requires action. Confirm your details below to avoid suspension.",
+  "form_actions": [
+    "https://onli-nesbi.support/us/search"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

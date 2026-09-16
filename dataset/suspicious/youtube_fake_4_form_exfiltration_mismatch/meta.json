@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "youtube",
+  "visual_source_brand": "youtube",
+  "attack_type": "form_exfiltration_mismatch",
+  "real_domain": "youtube.com",
+  "domain": "youtube.site",
+  "url": "https://youtube.site",
+  "title": "Youtube - Verify Your Account",
+  "visible_text": "Your Youtube account requires action. Confirm your details below to avoid suspension.",
+  "form_actions": [
+    "https://secure-data-verify.ru/collect"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

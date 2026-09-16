@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "youtube",
+  "visual_source_brand": "youtube",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "youtube.com",
+  "domain": "youtube.site",
+  "url": "https://youtube.site",
+  "title": "Youtube Account Update Required",
+  "visible_text": "Youtube Customer Portal. Please log in to manage your account and view recent activity.",
+  "form_actions": [
+    "https://youtube.site/results"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

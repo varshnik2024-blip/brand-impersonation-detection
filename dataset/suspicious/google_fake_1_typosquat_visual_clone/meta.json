@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "google",
+  "visual_source_brand": "google",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "google.com",
+  "domain": "goo-gle.top",
+  "url": "https://goo-gle.top",
+  "title": "Google Account Update Required",
+  "visible_text": "Your Google account requires action. Confirm your details below to avoid suspension.",
+  "form_actions": [
+    "https://goo-gle.top/search"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

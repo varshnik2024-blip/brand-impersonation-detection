@@ -1,0 +1,13 @@
+{
+  "brand_impersonated": "dropbox",
+  "visual_source_brand": "zoom",
+  "attack_type": "cross_brand_asset_reuse",
+  "real_domain": "dropbox.com",
+  "domain": "dropbox.xyz",
+  "url": "https://dropbox.xyz",
+  "title": "Dropbox Account Update Required",
+  "visible_text": "Dropbox Customer Portal. Please log in to manage your account and view recent activity.",
+  "form_actions": [],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

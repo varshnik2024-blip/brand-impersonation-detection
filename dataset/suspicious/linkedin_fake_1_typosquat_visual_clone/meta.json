@@ -1,0 +1,16 @@
+{
+  "brand_impersonated": "linkedin",
+  "visual_source_brand": "linkedin",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "linkedin.com",
+  "domain": "linkedin.top",
+  "url": "https://linkedin.top",
+  "title": "Linkedin Account Update Required",
+  "visible_text": "Welcome back. Sign in to your Linkedin account to continue. Enter your email and password below.",
+  "form_actions": [
+    "https://linkedin.top/uas/login-submit",
+    "https://linkedin.top/uas/login-submit"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

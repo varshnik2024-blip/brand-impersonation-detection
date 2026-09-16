@@ -1,0 +1,13 @@
+{
+  "brand_impersonated": "paypal",
+  "visual_source_brand": "discord",
+  "attack_type": "cross_brand_asset_reuse",
+  "real_domain": "paypal.com",
+  "domain": "pay-pal.support",
+  "url": "https://pay-pal.support",
+  "title": "Paypal Customer Support Login",
+  "visible_text": "Welcome back. Sign in to your Paypal account to continue. Enter your email and password below.",
+  "form_actions": [],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

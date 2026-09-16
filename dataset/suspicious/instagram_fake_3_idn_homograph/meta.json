@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "instagram",
+  "visual_source_brand": "instagram",
+  "attack_type": "idn_homograph",
+  "real_domain": "instagram.com",
+  "domain": "xn--istagram-wbh.com",
+  "url": "https://xn--istagram-wbh.com",
+  "title": "Instagram Account Update Required",
+  "visible_text": "Welcome back. Sign in to your Instagram account to continue. Enter your email and password below.",
+  "form_actions": [
+    "https://xn--istagram-wbh.com"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "canva",
+  "visual_source_brand": "facebook",
+  "attack_type": "cross_brand_asset_reuse",
+  "real_domain": "canva.com",
+  "domain": "canva-verify.xyz",
+  "url": "https://canva-verify.xyz",
+  "title": "Canva Account Update Required",
+  "visible_text": "Your Canva account requires action. Confirm your details below to avoid suspension.",
+  "form_actions": [
+    "https://canva-verify.xyz"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

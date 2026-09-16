@@ -1,0 +1,16 @@
+{
+  "brand_impersonated": "linkedin",
+  "visual_source_brand": "linkedin",
+  "attack_type": "idn_homograph",
+  "real_domain": "linkedin.com",
+  "domain": "xn--linkdn-6of9x.com",
+  "url": "https://xn--linkdn-6of9x.com",
+  "title": "Linkedin Sign In - Security Check",
+  "visible_text": "Linkedin Security Alert: We noticed unusual activity. Please verify your identity to keep your account safe.",
+  "form_actions": [
+    "https://xn--linkdn-6of9x.com/uas/login-submit",
+    "https://xn--linkdn-6of9x.com/uas/login-submit"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

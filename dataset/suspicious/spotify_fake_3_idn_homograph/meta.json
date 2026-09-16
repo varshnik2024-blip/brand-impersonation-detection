@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "spotify",
+  "visual_source_brand": "spotify",
+  "attack_type": "idn_homograph",
+  "real_domain": "spotify.com",
+  "domain": "xn--spoif-ode50g.com",
+  "url": "https://xn--spoif-ode50g.com",
+  "title": "Spotify Sign In - Security Check",
+  "visible_text": "Welcome back. Sign in to your Spotify account to continue. Enter your email and password below.",
+  "form_actions": [
+    "https://xn--spoif-ode50g.com"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

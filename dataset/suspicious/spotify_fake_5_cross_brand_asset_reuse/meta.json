@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "spotify",
+  "visual_source_brand": "openAI",
+  "attack_type": "cross_brand_asset_reuse",
+  "real_domain": "spotify.com",
+  "domain": "spotlfy.com",
+  "url": "https://spotlfy.com",
+  "title": "Spotify Customer Support Login",
+  "visible_text": "Your Spotify account requires action. Confirm your details below to avoid suspension.",
+  "form_actions": [
+    "https://spotlfy.com"
+  ],
+  "favicon_saved": false,
+  "label": "impersonation"
+}

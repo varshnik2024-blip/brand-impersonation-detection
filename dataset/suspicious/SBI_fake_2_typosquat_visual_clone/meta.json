@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "SBI",
+  "visual_source_brand": "SBI",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "onlinesbi.sbi",
+  "domain": "onlinesbl.sbi",
+  "url": "https://onlinesbl.sbi",
+  "title": "Sbi Customer Support Login",
+  "visible_text": "Your Sbi account requires action. Confirm your details below to avoid suspension.",
+  "form_actions": [
+    "https://onlinesbl.sbi"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

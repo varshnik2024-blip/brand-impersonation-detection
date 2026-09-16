@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "SBI",
+  "visual_source_brand": "SBI",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "onlinesbi.sbi",
+  "domain": "onli-nesbi.top",
+  "url": "https://onli-nesbi.top",
+  "title": "Sbi - Verify Your Account",
+  "visible_text": "Sbi Security Alert: We noticed unusual activity. Please verify your identity to keep your account safe.",
+  "form_actions": [
+    "https://onli-nesbi.top"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

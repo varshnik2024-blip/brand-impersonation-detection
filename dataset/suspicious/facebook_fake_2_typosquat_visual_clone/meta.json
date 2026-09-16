@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "facebook",
+  "visual_source_brand": "facebook",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "facebook.com",
+  "domain": "fac3book.com",
+  "url": "https://fac3book.com",
+  "title": "Welcome to Facebook - Confirm Details",
+  "visible_text": "Facebook Security Alert: We noticed unusual activity. Please verify your identity to keep your account safe.",
+  "form_actions": [
+    "https://fac3book.com"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

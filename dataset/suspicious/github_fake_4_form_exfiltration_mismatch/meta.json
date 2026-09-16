@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "github",
+  "visual_source_brand": "github",
+  "attack_type": "form_exfiltration_mismatch",
+  "real_domain": "github.com",
+  "domain": "github-update.top",
+  "url": "https://github-update.top",
+  "title": "Github - Verify Your Account",
+  "visible_text": "Welcome back. Sign in to your Github account to continue. Enter your email and password below.",
+  "form_actions": [
+    "https://user-auth-portal.xyz/collect"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

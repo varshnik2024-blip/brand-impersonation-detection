@@ -1,0 +1,16 @@
+{
+  "brand_impersonated": "netflix",
+  "visual_source_brand": "netflix",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "netflix.com",
+  "domain": "net-flix.site",
+  "url": "https://net-flix.site",
+  "title": "Welcome to Netflix - Confirm Details",
+  "visible_text": "Netflix Customer Portal. Please log in to manage your account and view recent activity.",
+  "form_actions": [
+    "https://net-flix.site",
+    "https://net-flix.site"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

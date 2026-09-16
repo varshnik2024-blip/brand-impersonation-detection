@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "flipkart",
+  "visual_source_brand": "flipkart",
+  "attack_type": "idn_homograph",
+  "real_domain": "flipkart.com",
+  "domain": "xn--flipkar-kqf.com",
+  "url": "https://xn--flipkar-kqf.com",
+  "title": "Flipkart Sign In - Security Check",
+  "visible_text": "Welcome back. Sign in to your Flipkart account to continue. Enter your email and password below.",
+  "form_actions": [
+    "https://xn--flipkar-kqf.com/search"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

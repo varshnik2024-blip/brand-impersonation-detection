@@ -1,0 +1,17 @@
+{
+  "brand_impersonated": "amazon",
+  "visual_source_brand": "amazon",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "amazon.in",
+  "domain": "amaz0n.in",
+  "url": "https://amaz0n.in",
+  "title": "Welcome to Amazon - Confirm Details",
+  "visible_text": "Your Amazon account requires action. Confirm your details below to avoid suspension.",
+  "form_actions": [
+    "https://amaz0n.in/s/ref=nb_sb_noss",
+    "https://amaz0n.in/get",
+    "https://amaz0n.in"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

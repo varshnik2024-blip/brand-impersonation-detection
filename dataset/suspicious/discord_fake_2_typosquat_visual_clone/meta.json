@@ -1,0 +1,13 @@
+{
+  "brand_impersonated": "discord",
+  "visual_source_brand": "discord",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "discord.com",
+  "domain": "discord.online",
+  "url": "https://discord.online",
+  "title": "Discord Customer Support Login",
+  "visible_text": "Discord Security Alert: We noticed unusual activity. Please verify your identity to keep your account safe.",
+  "form_actions": [],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

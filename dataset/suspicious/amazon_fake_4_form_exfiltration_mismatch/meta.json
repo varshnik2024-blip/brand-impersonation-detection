@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "amazon",
+  "visual_source_brand": "amazon",
+  "attack_type": "form_exfiltration_mismatch",
+  "real_domain": "amazon.in",
+  "domain": "ama-zon.xyz",
+  "url": "https://ama-zon.xyz",
+  "title": "Amazon Account Update Required",
+  "visible_text": "Amazon Customer Portal. Please log in to manage your account and view recent activity.",
+  "form_actions": [
+    "https://account-check-service.top/collect"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

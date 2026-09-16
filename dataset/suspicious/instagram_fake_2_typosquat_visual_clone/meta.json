@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "instagram",
+  "visual_source_brand": "instagram",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "instagram.com",
+  "domain": "instagram-login.info",
+  "url": "https://instagram-login.info",
+  "title": "Instagram Customer Support Login",
+  "visible_text": "Your Instagram account requires action. Confirm your details below to avoid suspension.",
+  "form_actions": [
+    "https://instagram-login.info"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

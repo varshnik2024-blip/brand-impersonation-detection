@@ -1,0 +1,16 @@
+{
+  "brand_impersonated": "github",
+  "visual_source_brand": "github",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "github.com",
+  "domain": "github.xyz",
+  "url": "https://github.xyz",
+  "title": "Welcome to Github - Confirm Details",
+  "visible_text": "Your Github account requires action. Confirm your details below to avoid suspension.",
+  "form_actions": [
+    "https://github.xyz/signup",
+    "https://github.xyz/signup"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

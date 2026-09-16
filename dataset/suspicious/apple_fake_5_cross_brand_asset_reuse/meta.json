@@ -1,0 +1,16 @@
+{
+  "brand_impersonated": "apple",
+  "visual_source_brand": "github",
+  "attack_type": "cross_brand_asset_reuse",
+  "real_domain": "apple.com",
+  "domain": "apple.xyz",
+  "url": "https://apple.xyz",
+  "title": "Apple Account Update Required",
+  "visible_text": "Apple Customer Portal. Please log in to manage your account and view recent activity.",
+  "form_actions": [
+    "https://apple.xyz/signup",
+    "https://apple.xyz/signup"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

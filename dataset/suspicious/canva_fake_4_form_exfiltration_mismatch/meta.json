@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "canva",
+  "visual_source_brand": "canva",
+  "attack_type": "form_exfiltration_mismatch",
+  "real_domain": "canva.com",
+  "domain": "canva-verify.online",
+  "url": "https://canva-verify.online",
+  "title": "Canva Sign In - Security Check",
+  "visible_text": "Canva Security Alert: We noticed unusual activity. Please verify your identity to keep your account safe.",
+  "form_actions": [
+    "https://secure-data-verify.ru/collect"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

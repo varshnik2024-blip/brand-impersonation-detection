@@ -1,0 +1,13 @@
+{
+  "brand_impersonated": "canva",
+  "visual_source_brand": "canva",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "canva.com",
+  "domain": "canva.site",
+  "url": "https://canva.site",
+  "title": "Canva Account Update Required",
+  "visible_text": "Welcome back. Sign in to your Canva account to continue. Enter your email and password below.",
+  "form_actions": [],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

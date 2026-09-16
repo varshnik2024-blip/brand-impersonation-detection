@@ -1,0 +1,17 @@
+{
+  "brand_impersonated": "amazon",
+  "visual_source_brand": "amazon",
+  "attack_type": "idn_homograph",
+  "real_domain": "amazon.in",
+  "domain": "xn--amazo-ibe.in",
+  "url": "https://xn--amazo-ibe.in",
+  "title": "Amazon - Verify Your Account",
+  "visible_text": "Amazon Security Alert: We noticed unusual activity. Please verify your identity to keep your account safe.",
+  "form_actions": [
+    "https://xn--amazo-ibe.in/s/ref=nb_sb_noss",
+    "https://xn--amazo-ibe.in/get",
+    "https://xn--amazo-ibe.in"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

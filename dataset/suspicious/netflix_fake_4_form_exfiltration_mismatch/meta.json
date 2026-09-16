@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "netflix",
+  "visual_source_brand": "netflix",
+  "attack_type": "form_exfiltration_mismatch",
+  "real_domain": "netflix.com",
+  "domain": "netflix.xyz",
+  "url": "https://netflix.xyz",
+  "title": "Netflix Account Update Required",
+  "visible_text": "Your Netflix account requires action. Confirm your details below to avoid suspension.",
+  "form_actions": [
+    "https://account-check-service.top/collect"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "facebook",
+  "visual_source_brand": "facebook",
+  "attack_type": "idn_homograph",
+  "real_domain": "facebook.com",
+  "domain": "xn--facbook-9gg.com",
+  "url": "https://xn--facbook-9gg.com",
+  "title": "Welcome to Facebook - Confirm Details",
+  "visible_text": "Welcome back. Sign in to your Facebook account to continue. Enter your email and password below.",
+  "form_actions": [
+    "https://xn--facbook-9gg.com"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

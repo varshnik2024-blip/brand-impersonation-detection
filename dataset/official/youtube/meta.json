@@ -3,6 +3,10 @@
   "domain": "youtube.com",
   "url": "https://youtube.com",
   "title": "YouTube",
-  "favicon_url": "https://www.youtube.com/s/desktop/0715bbf9/img/favicon.ico",
-  "favicon_saved": true
+  "favicon_url": "https://www.youtube.com/s/desktop/f82dea74/img/favicon.ico",
+  "favicon_saved": true,
+  "visible_text": "IN Skip navigation Sign in Home Shorts Subscriptions You History Sign in to like videos, comment and subscribe. Sign in Explore Shopping Music Movies & TV Show more More from YouTube Try Premium for $0 YouTube Music YouTube Kids Report history AboutPressCopyrightContact usCreatorAdvertiseDevelopers TermsPrivacyPolicy & SafetyHow YouTube worksTest new features \u00a9 2026 Google LLC Try searching to get started Start watching videos to help us build a feed of videos that you'll love.",
+  "form_actions": [
+    "https://youtube.com/results"
+  ]
 }

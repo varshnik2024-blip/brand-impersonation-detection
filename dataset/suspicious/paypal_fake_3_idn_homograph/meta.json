@@ -1,0 +1,13 @@
+{
+  "brand_impersonated": "paypal",
+  "visual_source_brand": "paypal",
+  "attack_type": "idn_homograph",
+  "real_domain": "paypal.com",
+  "domain": "xn--pypl-0ldc.com",
+  "url": "https://xn--pypl-0ldc.com",
+  "title": "Paypal Customer Support Login",
+  "visible_text": "Paypal Security Alert: We noticed unusual activity. Please verify your identity to keep your account safe.",
+  "form_actions": [],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

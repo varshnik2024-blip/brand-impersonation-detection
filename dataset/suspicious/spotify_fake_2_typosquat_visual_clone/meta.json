@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "spotify",
+  "visual_source_brand": "spotify",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "spotify.com",
+  "domain": "sp0tify.com",
+  "url": "https://sp0tify.com",
+  "title": "Spotify - Verify Your Account",
+  "visible_text": "Your Spotify account requires action. Confirm your details below to avoid suspension.",
+  "form_actions": [
+    "https://sp0tify.com"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

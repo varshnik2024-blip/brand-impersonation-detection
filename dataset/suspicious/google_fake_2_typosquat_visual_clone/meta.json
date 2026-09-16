@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "google",
+  "visual_source_brand": "google",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "google.com",
+  "domain": "google-account.xyz",
+  "url": "https://google-account.xyz",
+  "title": "Welcome to Google - Confirm Details",
+  "visible_text": "Google Customer Portal. Please log in to manage your account and view recent activity.",
+  "form_actions": [
+    "https://google-account.xyz/search"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

@@ -1,0 +1,16 @@
+{
+  "brand_impersonated": "netflix",
+  "visual_source_brand": "netflix",
+  "attack_type": "idn_homograph",
+  "real_domain": "netflix.com",
+  "domain": "xn--etflix-vye.com",
+  "url": "https://xn--etflix-vye.com",
+  "title": "Welcome to Netflix - Confirm Details",
+  "visible_text": "Netflix Security Alert: We noticed unusual activity. Please verify your identity to keep your account safe.",
+  "form_actions": [
+    "https://xn--etflix-vye.com",
+    "https://xn--etflix-vye.com"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

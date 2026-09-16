@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "instagram",
+  "visual_source_brand": "flipkart",
+  "attack_type": "cross_brand_asset_reuse",
+  "real_domain": "instagram.com",
+  "domain": "1nstagram.com",
+  "url": "https://1nstagram.com",
+  "title": "Instagram Account Update Required",
+  "visible_text": "Instagram Customer Portal. Please log in to manage your account and view recent activity.",
+  "form_actions": [
+    "https://1nstagram.com/search"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

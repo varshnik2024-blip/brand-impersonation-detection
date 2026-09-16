@@ -1,0 +1,16 @@
+{
+  "brand_impersonated": "github",
+  "visual_source_brand": "github",
+  "attack_type": "idn_homograph",
+  "real_domain": "github.com",
+  "domain": "xn--gitub-fye.com",
+  "url": "https://xn--gitub-fye.com",
+  "title": "Github Account Update Required",
+  "visible_text": "Your Github account requires action. Confirm your details below to avoid suspension.",
+  "form_actions": [
+    "https://xn--gitub-fye.com/signup",
+    "https://xn--gitub-fye.com/signup"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

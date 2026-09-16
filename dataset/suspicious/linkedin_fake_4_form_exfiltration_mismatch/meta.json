@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "linkedin",
+  "visual_source_brand": "linkedin",
+  "attack_type": "form_exfiltration_mismatch",
+  "real_domain": "linkedin.com",
+  "domain": "link-edin.support",
+  "url": "https://link-edin.support",
+  "title": "Linkedin Customer Support Login",
+  "visible_text": "Welcome back. Sign in to your Linkedin account to continue. Enter your email and password below.",
+  "form_actions": [
+    "https://account-check-service.top/collect"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

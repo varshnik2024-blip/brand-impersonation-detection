@@ -1,0 +1,13 @@
+{
+  "brand_impersonated": "dropbox",
+  "visual_source_brand": "dropbox",
+  "attack_type": "idn_homograph",
+  "real_domain": "dropbox.com",
+  "domain": "xn--dropbo-81e.com",
+  "url": "https://xn--dropbo-81e.com",
+  "title": "Dropbox Customer Support Login",
+  "visible_text": "Dropbox Customer Portal. Please log in to manage your account and view recent activity.",
+  "form_actions": [],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

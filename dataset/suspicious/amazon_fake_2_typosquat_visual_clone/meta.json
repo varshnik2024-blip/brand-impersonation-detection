@@ -1,0 +1,17 @@
+{
+  "brand_impersonated": "amazon",
+  "visual_source_brand": "amazon",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "amazon.in",
+  "domain": "amazon-secure.top",
+  "url": "https://amazon-secure.top",
+  "title": "Amazon Customer Support Login",
+  "visible_text": "Amazon Security Alert: We noticed unusual activity. Please verify your identity to keep your account safe.",
+  "form_actions": [
+    "https://amazon-secure.top/s/ref=nb_sb_noss",
+    "https://amazon-secure.top/get",
+    "https://amazon-secure.top"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

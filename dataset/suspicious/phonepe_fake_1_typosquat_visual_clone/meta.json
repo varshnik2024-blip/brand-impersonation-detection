@@ -1,0 +1,13 @@
+{
+  "brand_impersonated": "phonepe",
+  "visual_source_brand": "phonepe",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "phonepe.com",
+  "domain": "phonepe.support",
+  "url": "https://phonepe.support",
+  "title": "Phonepe Customer Support Login",
+  "visible_text": "Welcome back. Sign in to your Phonepe account to continue. Enter your email and password below.",
+  "form_actions": [],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

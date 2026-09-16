@@ -1,0 +1,13 @@
+{
+  "brand_impersonated": "phonepe",
+  "visual_source_brand": "phonepe",
+  "attack_type": "idn_homograph",
+  "real_domain": "phonepe.com",
+  "domain": "xn--honepe-9qf.com",
+  "url": "https://xn--honepe-9qf.com",
+  "title": "Phonepe Sign In - Security Check",
+  "visible_text": "Phonepe Security Alert: We noticed unusual activity. Please verify your identity to keep your account safe.",
+  "form_actions": [],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

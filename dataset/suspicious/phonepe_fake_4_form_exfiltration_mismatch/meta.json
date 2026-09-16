@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "phonepe",
+  "visual_source_brand": "phonepe",
+  "attack_type": "form_exfiltration_mismatch",
+  "real_domain": "phonepe.com",
+  "domain": "phonepe-login.info",
+  "url": "https://phonepe-login.info",
+  "title": "Phonepe - Verify Your Account",
+  "visible_text": "Your Phonepe account requires action. Confirm your details below to avoid suspension.",
+  "form_actions": [
+    "https://secure-data-verify.ru/collect"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

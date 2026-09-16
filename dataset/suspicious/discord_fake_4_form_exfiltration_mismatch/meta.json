@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "discord",
+  "visual_source_brand": "discord",
+  "attack_type": "form_exfiltration_mismatch",
+  "real_domain": "discord.com",
+  "domain": "dlscord.com",
+  "url": "https://dlscord.com",
+  "title": "Discord Account Update Required",
+  "visible_text": "Your Discord account requires action. Confirm your details below to avoid suspension.",
+  "form_actions": [
+    "https://account-check-service.top/collect"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

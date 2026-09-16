@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "facebook",
+  "visual_source_brand": "facebook",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "facebook.com",
+  "domain": "fac3book.com",
+  "url": "https://fac3book.com",
+  "title": "Facebook Sign In - Security Check",
+  "visible_text": "Facebook Customer Portal. Please log in to manage your account and view recent activity.",
+  "form_actions": [
+    "https://fac3book.com"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

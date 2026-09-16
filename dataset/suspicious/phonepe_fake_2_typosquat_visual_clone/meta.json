@@ -1,0 +1,13 @@
+{
+  "brand_impersonated": "phonepe",
+  "visual_source_brand": "phonepe",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "phonepe.com",
+  "domain": "pho-nepe.top",
+  "url": "https://pho-nepe.top",
+  "title": "Welcome to Phonepe - Confirm Details",
+  "visible_text": "Your Phonepe account requires action. Confirm your details below to avoid suspension.",
+  "form_actions": [],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

@@ -1,0 +1,13 @@
+{
+  "brand_impersonated": "facebook",
+  "visual_source_brand": "paypal",
+  "attack_type": "cross_brand_asset_reuse",
+  "real_domain": "facebook.com",
+  "domain": "facebook.site",
+  "url": "https://facebook.site",
+  "title": "Facebook Customer Support Login",
+  "visible_text": "Your Facebook account requires action. Confirm your details below to avoid suspension.",
+  "form_actions": [],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

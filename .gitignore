@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Live-scan temporary captures (created by detector.py at runtime)
+temp_capture/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Keep the trained model and dataset -- they ARE part of the deliverable
+# (models/detector_model.pkl, dataset/official/, dataset/suspicious/,
+# dataset/features.csv are intentionally NOT ignored, since the project's
+# results are only reproducible with them.)

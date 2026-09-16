@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "google",
+  "visual_source_brand": "google",
+  "attack_type": "idn_homograph",
+  "real_domain": "google.com",
+  "domain": "xn--gogle-sce.com",
+  "url": "https://xn--gogle-sce.com",
+  "title": "Google Account Update Required",
+  "visible_text": "Your Google account requires action. Confirm your details below to avoid suspension.",
+  "form_actions": [
+    "https://xn--gogle-sce.com/search"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

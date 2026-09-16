@@ -1,0 +1,13 @@
+{
+  "brand_impersonated": "zoom",
+  "visual_source_brand": "zoom",
+  "attack_type": "idn_homograph",
+  "real_domain": "zoom.us",
+  "domain": "xn--zoo-med.us",
+  "url": "https://xn--zoo-med.us",
+  "title": "Zoom Customer Support Login",
+  "visible_text": "Your Zoom account requires action. Confirm your details below to avoid suspension.",
+  "form_actions": [],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

@@ -13,6 +13,11 @@ PROJECT_ROOT = os.path.dirname(SCRIPT_DIR)  # code/ -> project root
 BRANDS_CSV = os.path.join(PROJECT_ROOT, "brands.csv")
 DATASET_DIR = os.path.join(PROJECT_ROOT, "dataset", "official")
 
+# How much visible text to keep from the page body. This only needs to be
+# enough for the text channel to see whether a brand name is mentioned near
+# the top of the page -- it does not need the entire page.
+VISIBLE_TEXT_MAX_CHARS = 2000
+
 os.makedirs(DATASET_DIR, exist_ok=True)
 
 
@@ -56,6 +61,60 @@ def download_favicon(favicon_url, save_path):
     return False
 
 
+def resolve_form_action(action_attr, base_url):
+    """
+    Resolves a raw <form action="..."> attribute to an absolute URL.
+
+    Per the HTML spec, a form with NO action attribute (or an empty one)
+    submits to the page's own current URL -- so an empty action is NOT "no
+    destination," it's "submits to itself," which is exactly the behavior a
+    genuine site has. This distinction matters: if we treated a missing
+    action as "unknown," a genuine site's own login form (which very often
+    omits the action attribute entirely) would look identical to a page
+    with no form at all, weakening the structural channel exactly on
+    genuine sites.
+    """
+    if not action_attr or not action_attr.strip():
+        return base_url
+    return urljoin(base_url, action_attr.strip())
+
+
+def extract_form_actions(page, base_url):
+    """
+    Extracts every <form> element's resolved destination URL on the page.
+    This is the raw evidence Channel 4 (structural/form-action) in
+    identity_channels.py compares against each brand's known domain.
+    Returns an empty list if the page has no forms at all -- callers must
+    NOT treat that the same as "form points nowhere suspicious"; see the
+    has_form flag handling in feature_pipeline.py.
+    """
+    try:
+        raw_actions = page.eval_on_selector_all(
+            "form",
+            "forms => forms.map(f => f.getAttribute('action'))",
+        )
+    except Exception:
+        return []
+    return [resolve_form_action(action, base_url) for action in raw_actions]
+
+
+def extract_visible_text(page, max_chars=VISIBLE_TEXT_MAX_CHARS):
+    """
+    Extracts the visible (rendered) body text of the page, truncated to
+    max_chars. This is the raw evidence Channel 3 (textual/brand-mention)
+    in identity_channels.py searches for brand-name occurrences in.
+    Uses page.inner_text() rather than raw HTML so hidden/script content
+    doesn't pollute the signal -- we want what a human visitor would
+    actually read.
+    """
+    try:
+        text = page.inner_text("body")
+    except Exception:
+        return ""
+    collapsed = re.sub(r"\s+", " ", text).strip()
+    return collapsed[:max_chars]
+
+
 def collect_for_brand(playwright, brand, domain):
     brand_dir = os.path.join(DATASET_DIR, brand)
     os.makedirs(brand_dir, exist_ok=True)
@@ -84,6 +143,8 @@ def collect_for_brand(playwright, brand, domain):
     title = ""
     favicon_url = ""
     favicon_saved = False
+    visible_text = ""
+    form_actions = []
 
     try:
         try:
@@ -205,6 +266,16 @@ def collect_for_brand(playwright, brand, domain):
         else:
             print("    [!] No favicon saved")
 
+        # --- NEW: visible text + form actions (feed Channels 3 and 4) ---
+        visible_text = extract_visible_text(page)
+        print(f"    Captured visible text ({len(visible_text)} chars)")
+
+        form_actions = extract_form_actions(page, url)
+        if form_actions:
+            print(f"    Captured {len(form_actions)} form action(s): {form_actions}")
+        else:
+            print("    No <form> elements found on page")
+
     except Exception as e:
         print(f"    [!] Error collecting {brand}: {e}")
     finally:
@@ -217,6 +288,8 @@ def collect_for_brand(playwright, brand, domain):
         "title": title,
         "favicon_url": favicon_url,
         "favicon_saved": favicon_saved,
+        "visible_text": visible_text,
+        "form_actions": form_actions,
     }
     meta_path = os.path.join(brand_dir, "meta.json")
     with open(meta_path, "w", encoding="utf-8") as f:
@@ -231,7 +304,7 @@ def main():
         for entry in brands:
             collect_for_brand(playwright, entry["brand"], entry["domain"])
 
-    print("\nDone. Official dataset updated with screenshots, favicons, and metadata.")
+    print("\nDone. Official dataset updated with screenshots, favicons, visible text, form actions, and metadata.")
 
 
 if __name__ == "__main__":

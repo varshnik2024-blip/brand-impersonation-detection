@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "apple",
+  "visual_source_brand": "apple",
+  "attack_type": "form_exfiltration_mismatch",
+  "real_domain": "apple.com",
+  "domain": "apple-account.xyz",
+  "url": "https://apple-account.xyz",
+  "title": "Apple - Verify Your Account",
+  "visible_text": "Welcome back. Sign in to your Apple account to continue. Enter your email and password below.",
+  "form_actions": [
+    "https://verify-now-service.support/collect"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

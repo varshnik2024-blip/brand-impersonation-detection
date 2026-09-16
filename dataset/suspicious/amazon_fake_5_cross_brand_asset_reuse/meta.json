@@ -1,0 +1,16 @@
+{
+  "brand_impersonated": "amazon",
+  "visual_source_brand": "github",
+  "attack_type": "cross_brand_asset_reuse",
+  "real_domain": "amazon.in",
+  "domain": "ama-zon.top",
+  "url": "https://ama-zon.top",
+  "title": "Amazon Sign In - Security Check",
+  "visible_text": "Amazon Security Alert: We noticed unusual activity. Please verify your identity to keep your account safe.",
+  "form_actions": [
+    "https://ama-zon.top/signup",
+    "https://ama-zon.top/signup"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

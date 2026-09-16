@@ -1,0 +1,13 @@
+{
+  "brand_impersonated": "github",
+  "visual_source_brand": "zoom",
+  "attack_type": "cross_brand_asset_reuse",
+  "real_domain": "github.com",
+  "domain": "git-hub.support",
+  "url": "https://git-hub.support",
+  "title": "Welcome to Github - Confirm Details",
+  "visible_text": "Github Security Alert: We noticed unusual activity. Please verify your identity to keep your account safe.",
+  "form_actions": [],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

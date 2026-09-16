@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "youtube",
+  "visual_source_brand": "youtube",
+  "attack_type": "idn_homograph",
+  "real_domain": "youtube.com",
+  "domain": "xn--yoube-bce15g.com",
+  "url": "https://xn--yoube-bce15g.com",
+  "title": "Youtube Sign In - Security Check",
+  "visible_text": "Youtube Customer Portal. Please log in to manage your account and view recent activity.",
+  "form_actions": [
+    "https://xn--yoube-bce15g.com/results"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

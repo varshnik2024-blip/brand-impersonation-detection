@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "instagram",
+  "visual_source_brand": "instagram",
+  "attack_type": "form_exfiltration_mismatch",
+  "real_domain": "instagram.com",
+  "domain": "instagram.xyz",
+  "url": "https://instagram.xyz",
+  "title": "Instagram Account Update Required",
+  "visible_text": "Instagram Customer Portal. Please log in to manage your account and view recent activity.",
+  "form_actions": [
+    "https://data-sync-portal.site/collect"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

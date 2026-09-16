@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "youtube",
+  "visual_source_brand": "youtube",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "youtube.com",
+  "domain": "you-tube.support",
+  "url": "https://you-tube.support",
+  "title": "Youtube Account Update Required",
+  "visible_text": "Your Youtube account requires action. Confirm your details below to avoid suspension.",
+  "form_actions": [
+    "https://you-tube.support/results"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "openAI",
+  "visual_source_brand": "openAI",
+  "attack_type": "idn_homograph",
+  "real_domain": "openai.com",
+  "domain": "xn--opena-r2e.com",
+  "url": "https://xn--opena-r2e.com",
+  "title": "Openai Account Update Required",
+  "visible_text": "Welcome back. Sign in to your Openai account to continue. Enter your email and password below.",
+  "form_actions": [
+    "https://xn--opena-r2e.com"
+  ],
+  "favicon_saved": false,
+  "label": "impersonation"
+}

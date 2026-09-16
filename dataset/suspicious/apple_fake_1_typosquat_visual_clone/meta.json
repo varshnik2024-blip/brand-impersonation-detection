@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "apple",
+  "visual_source_brand": "apple",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "apple.com",
+  "domain": "apple-support.online",
+  "url": "https://apple-support.online",
+  "title": "Apple Sign In - Security Check",
+  "visible_text": "Apple Security Alert: We noticed unusual activity. Please verify your identity to keep your account safe.",
+  "form_actions": [
+    "https://apple-support.online/us/search"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

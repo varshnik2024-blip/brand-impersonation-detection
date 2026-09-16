@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "facebook",
+  "visual_source_brand": "facebook",
+  "attack_type": "form_exfiltration_mismatch",
+  "real_domain": "facebook.com",
+  "domain": "fac3book.com",
+  "url": "https://fac3book.com",
+  "title": "Facebook Customer Support Login",
+  "visible_text": "Your Facebook account requires action. Confirm your details below to avoid suspension.",
+  "form_actions": [
+    "https://account-check-service.top/collect"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

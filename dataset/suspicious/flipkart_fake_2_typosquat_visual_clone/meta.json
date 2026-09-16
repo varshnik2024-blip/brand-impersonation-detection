@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "flipkart",
+  "visual_source_brand": "flipkart",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "flipkart.com",
+  "domain": "flip-kart.online",
+  "url": "https://flip-kart.online",
+  "title": "Flipkart Account Update Required",
+  "visible_text": "Flipkart Customer Portal. Please log in to manage your account and view recent activity.",
+  "form_actions": [
+    "https://flip-kart.online/search"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

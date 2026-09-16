@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "openAI",
+  "visual_source_brand": "openAI",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "openai.com",
+  "domain": "openai.xyz",
+  "url": "https://openai.xyz",
+  "title": "Openai Account Update Required",
+  "visible_text": "Your Openai account requires action. Confirm your details below to avoid suspension.",
+  "form_actions": [
+    "https://openai.xyz"
+  ],
+  "favicon_saved": false,
+  "label": "impersonation"
+}

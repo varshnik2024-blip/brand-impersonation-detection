@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "spotify",
+  "visual_source_brand": "spotify",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "spotify.com",
+  "domain": "spo-tify.top",
+  "url": "https://spo-tify.top",
+  "title": "Spotify Account Update Required",
+  "visible_text": "Spotify Security Alert: We noticed unusual activity. Please verify your identity to keep your account safe.",
+  "form_actions": [
+    "https://spo-tify.top"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

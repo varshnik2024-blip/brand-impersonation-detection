@@ -1,0 +1,13 @@
+{
+  "brand_impersonated": "openAI",
+  "visual_source_brand": "dropbox",
+  "attack_type": "cross_brand_asset_reuse",
+  "real_domain": "openai.com",
+  "domain": "openai.info",
+  "url": "https://openai.info",
+  "title": "Openai - Verify Your Account",
+  "visible_text": "Openai Security Alert: We noticed unusual activity. Please verify your identity to keep your account safe.",
+  "form_actions": [],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

@@ -1,0 +1,13 @@
+{
+  "brand_impersonated": "canva",
+  "visual_source_brand": "canva",
+  "attack_type": "idn_homograph",
+  "real_domain": "canva.com",
+  "domain": "xn--cana-snd.com",
+  "url": "https://xn--cana-snd.com",
+  "title": "Canva Sign In - Security Check",
+  "visible_text": "Welcome back. Sign in to your Canva account to continue. Enter your email and password below.",
+  "form_actions": [],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

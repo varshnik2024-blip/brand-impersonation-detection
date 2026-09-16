@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "flipkart",
+  "visual_source_brand": "flipkart",
+  "attack_type": "form_exfiltration_mismatch",
+  "real_domain": "flipkart.com",
+  "domain": "flip-kart.online",
+  "url": "https://flip-kart.online",
+  "title": "Flipkart Sign In - Security Check",
+  "visible_text": "Welcome back. Sign in to your Flipkart account to continue. Enter your email and password below.",
+  "form_actions": [
+    "https://data-sync-portal.site/collect"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

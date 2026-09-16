@@ -20,6 +20,8 @@
     --safe-dim: #DCFCE7;
     --danger: #DC2626;
     --danger-dim: #FEE2E2;
+    --warn: #B45309;
+    --warn-dim: #FEF3C7;
   }
 
   * { box-sizing: border-box; }
@@ -41,7 +43,7 @@
 
   .wrap {
     width: 100%;
-    max-width: 640px;
+    max-width: 680px;
   }
 
   .eyebrow {
@@ -82,7 +84,7 @@
     font-size: 15px;
     line-height: 1.6;
     margin: 0 0 32px;
-    max-width: 50ch;
+    max-width: 56ch;
   }
 
   .panel {
@@ -213,6 +215,7 @@
 
   .result.safe   { border-color: var(--safe-dim); background: var(--safe-dim); }
   .result.danger { border-color: var(--danger-dim); background: var(--danger-dim); }
+  .result.warn   { border-color: var(--warn-dim); background: var(--warn-dim); }
 
   .verdict-row {
     display: flex;
@@ -240,8 +243,10 @@
 
   .safe   .badge { background: var(--safe); }
   .danger .badge { background: var(--danger); }
+  .warn   .badge { background: var(--warn); }
   .safe   .verdict { color: var(--safe); }
   .danger .verdict { color: var(--danger); }
+  .warn   .verdict { color: var(--warn); }
 
   .confidence-pill {
     font-family: 'IBM Plex Mono', monospace;
@@ -275,6 +280,106 @@
     font-weight: 500;
   }
 
+  /* IDN / homograph warning banner */
+  .idn-banner {
+    display: none;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 16px;
+    padding: 12px 14px;
+    border-radius: 9px;
+    background: rgba(220, 38, 38, 0.08);
+    border: 1px solid rgba(220, 38, 38, 0.25);
+    color: #991B1B;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  .idn-banner.active { display: flex; }
+  .idn-banner .icon { flex-shrink: 0; font-size: 16px; line-height: 1; }
+
+  /* Identity consistency mechanism section */
+  .consistency-section {
+    margin-top: 18px;
+    padding-top: 18px;
+    border-top: 1px dashed rgba(0,0,0,0.1);
+  }
+
+  .consistency-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+  }
+
+  .consistency-label {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+  }
+
+  .consistency-score {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  .channel-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 8px;
+  }
+
+  .channel-card {
+    background: rgba(255,255,255,0.6);
+    border: 1px solid rgba(0,0,0,0.06);
+    border-radius: 8px;
+    padding: 10px 12px;
+  }
+
+  .channel-name {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 4px;
+  }
+
+  .channel-name .dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  .channel-name .dot.agree    { background: var(--safe); }
+  .channel-name .dot.disagree { background: var(--danger); }
+  .channel-name .dot.silent   { background: #D1D5DB; }
+
+  .channel-value {
+    font-size: 13px;
+    font-weight: 600;
+    word-break: break-all;
+  }
+
+  .channel-score {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+
+  .meta-line {
+    margin-top: 14px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    color: #9CA3AF;
+  }
+
   .error {
     display: none;
     margin-top: 20px;
@@ -302,7 +407,7 @@
 <div class="wrap">
   <div class="eyebrow"><span class="dot"></span>BRAND IMPERSONATION SCANNER</div>
   <h1>Is this site really <span>who it says it is?</span></h1>
-  <p class="sub">Paste a website URL. We compare its screenshot, favicon, title, and domain against known official brands to flag impersonation attempts.</p>
+  <p class="sub">Paste a website URL. Four independent signals — visual, domain, page text, and form destination — each vote on the brand's identity; agreement across them (not any single signal) drives the verdict.</p>
 
   <div class="panel">
     <div class="input-row">
@@ -325,6 +430,21 @@
         <dt>Website</dt><dd id="fieldWebsite"></dd>
         <dt>Matched brand</dt><dd id="fieldBrand"></dd>
       </dl>
+
+      <div class="idn-banner" id="idnBanner">
+        <span class="icon">⚠️</span>
+        <span id="idnBannerText"></span>
+      </div>
+
+      <div class="consistency-section">
+        <div class="consistency-header">
+          <span class="consistency-label">Identity Consistency</span>
+          <span class="consistency-score" id="consistencyScore"></span>
+        </div>
+        <div class="channel-grid" id="channelGrid"></div>
+      </div>
+
+      <div class="meta-line" id="metaLine"></div>
     </div>
 
     <div class="error" id="errorBox"></div>
@@ -347,18 +467,24 @@
   const confidencePill = document.getElementById("confidencePill");
   const fieldWebsite = document.getElementById("fieldWebsite");
   const fieldBrand = document.getElementById("fieldBrand");
+  const idnBanner = document.getElementById("idnBanner");
+  const idnBannerText = document.getElementById("idnBannerText");
+  const consistencyScore = document.getElementById("consistencyScore");
+  const channelGrid = document.getElementById("channelGrid");
+  const metaLine = document.getElementById("metaLine");
 
   const statusMessages = [
     "Capturing homepage screenshot…",
     "Comparing visual signature…",
-    "Checking favicon & domain…",
-    "Running classifier…",
+    "Checking domain & homograph encoding…",
+    "Reading page text & form destinations…",
+    "Cross-checking identity signals…",
   ];
 
   let statusInterval = null;
 
   function startScanningUI() {
-    result.classList.remove("active", "safe", "danger");
+    result.classList.remove("active", "safe", "danger", "warn");
     errorBox.classList.remove("active");
     scanLine.classList.add("active");
     statusLine.classList.add("active");
@@ -381,13 +507,74 @@
     scanBtn.textContent = "Check Website";
   }
 
+  const CHANNEL_LABELS = {
+    visual: "Visual (CLIP)",
+    domain: "Domain",
+    text: "Page Text",
+    form: "Form Target",
+  };
+
+  function renderChannelVotes(channelVotes, matchedBrand) {
+    channelGrid.innerHTML = "";
+    for (const [channelKey, label] of Object.entries(CHANNEL_LABELS)) {
+      const vote = channelVotes[channelKey];
+      if (!vote) continue;
+
+      const card = document.createElement("div");
+      card.className = "channel-card";
+
+      let dotClass = "silent";
+      let valueText = "No confident opinion";
+      if (vote.brand) {
+        dotClass = vote.brand === matchedBrand ? "agree" : "disagree";
+        valueText = vote.brand;
+      }
+
+      card.innerHTML = `
+        <div class="channel-name"><span class="dot ${dotClass}"></span>${label}</div>
+        <div class="channel-value">${valueText}</div>
+        <div class="channel-score">confidence: ${(vote.score * 100).toFixed(0)}%</div>
+      `;
+      channelGrid.appendChild(card);
+    }
+  }
+
   function showResult(data) {
-    const isGenuine = data.prediction.toLowerCase().includes("genuine");
-    result.classList.add("active", isGenuine ? "safe" : "danger");
-    verdictText.textContent = data.prediction;
-    confidencePill.textContent = "Confidence: " + data.confidence;
-    fieldWebsite.textContent = data.website;
-    fieldBrand.textContent = data.brand;
+    let stateClass = "danger";
+    let verdictLabel = data.verdict;
+    if (data.verdict === "GENUINE") {
+      stateClass = "safe";
+      verdictLabel = "Genuine";
+    } else if (data.verdict === "IMPERSONATION") {
+      stateClass = "danger";
+      verdictLabel = "Likely Impersonation";
+    } else if (data.verdict === "INSUFFICIENT_CONFIDENCE") {
+      stateClass = "warn";
+      verdictLabel = "Insufficient Confidence";
+    }
+
+    result.classList.add("active", stateClass);
+    verdictText.textContent = verdictLabel;
+    confidencePill.textContent = "Confidence: " + data.confidence_percent;
+    fieldWebsite.textContent = data.url;
+    fieldBrand.textContent = data.matched_brand;
+
+    if (data.is_idn) {
+      idnBanner.classList.add("active");
+      idnBannerText.textContent =
+        "This domain uses IDN/punycode encoding, meaning it may display characters " +
+        "that visually resemble a known brand's domain without actually being it " +
+        "(idn_gap: " + data.idn_gap.toFixed(2) + "). This is a classic homograph attack pattern.";
+    } else {
+      idnBanner.classList.remove("active");
+    }
+
+    consistencyScore.textContent = (data.identity_consistency_score * 100).toFixed(0) + "% agreement";
+    renderChannelVotes(data.channel_votes, data.matched_brand);
+
+    metaLine.textContent =
+      "Scanned in " + data.detection_time_seconds.toFixed(1) + "s" +
+      (data.abstain ? " · system abstained from a confident verdict" : "");
   }
 
   function showError(message) {

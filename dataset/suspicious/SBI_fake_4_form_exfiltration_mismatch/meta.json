@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "SBI",
+  "visual_source_brand": "SBI",
+  "attack_type": "form_exfiltration_mismatch",
+  "real_domain": "onlinesbi.sbi",
+  "domain": "onlinesbi.xyz",
+  "url": "https://onlinesbi.xyz",
+  "title": "Sbi Customer Support Login",
+  "visible_text": "Sbi Security Alert: We noticed unusual activity. Please verify your identity to keep your account safe.",
+  "form_actions": [
+    "https://account-check-service.top/collect"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

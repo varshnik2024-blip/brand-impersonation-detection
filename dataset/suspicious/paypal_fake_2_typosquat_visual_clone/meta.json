@@ -1,0 +1,13 @@
+{
+  "brand_impersonated": "paypal",
+  "visual_source_brand": "paypal",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "paypal.com",
+  "domain": "pay-pal.support",
+  "url": "https://pay-pal.support",
+  "title": "Paypal - Verify Your Account",
+  "visible_text": "Paypal Customer Portal. Please log in to manage your account and view recent activity.",
+  "form_actions": [],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

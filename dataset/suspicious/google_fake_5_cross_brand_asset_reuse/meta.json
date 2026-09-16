@@ -1,0 +1,13 @@
+{
+  "brand_impersonated": "google",
+  "visual_source_brand": "phonepe",
+  "attack_type": "cross_brand_asset_reuse",
+  "real_domain": "google.com",
+  "domain": "go0gle.com",
+  "url": "https://go0gle.com",
+  "title": "Welcome to Google - Confirm Details",
+  "visible_text": "Google Customer Portal. Please log in to manage your account and view recent activity.",
+  "form_actions": [],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

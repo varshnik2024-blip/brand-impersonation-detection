@@ -1,0 +1,16 @@
+{
+  "brand_impersonated": "netflix",
+  "visual_source_brand": "netflix",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "netflix.com",
+  "domain": "netfllx.com",
+  "url": "https://netfllx.com",
+  "title": "Netflix Account Update Required",
+  "visible_text": "Netflix Security Alert: We noticed unusual activity. Please verify your identity to keep your account safe.",
+  "form_actions": [
+    "https://netfllx.com",
+    "https://netfllx.com"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

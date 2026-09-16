@@ -1,0 +1,13 @@
+{
+  "brand_impersonated": "discord",
+  "visual_source_brand": "discord",
+  "attack_type": "idn_homograph",
+  "real_domain": "discord.com",
+  "domain": "xn--dicrd-tce26h.com",
+  "url": "https://xn--dicrd-tce26h.com",
+  "title": "Welcome to Discord - Confirm Details",
+  "visible_text": "Discord Security Alert: We noticed unusual activity. Please verify your identity to keep your account safe.",
+  "form_actions": [],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

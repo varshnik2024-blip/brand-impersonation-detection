@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "discord",
+  "visual_source_brand": "flipkart",
+  "attack_type": "cross_brand_asset_reuse",
+  "real_domain": "discord.com",
+  "domain": "dis-cord.top",
+  "url": "https://dis-cord.top",
+  "title": "Discord - Verify Your Account",
+  "visible_text": "Welcome back. Sign in to your Discord account to continue. Enter your email and password below.",
+  "form_actions": [
+    "https://dis-cord.top/search"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

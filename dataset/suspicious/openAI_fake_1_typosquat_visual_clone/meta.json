@@ -1,0 +1,15 @@
+{
+  "brand_impersonated": "openAI",
+  "visual_source_brand": "openAI",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "openai.com",
+  "domain": "ope-nai.support",
+  "url": "https://ope-nai.support",
+  "title": "Openai - Verify Your Account",
+  "visible_text": "Your Openai account requires action. Confirm your details below to avoid suspension.",
+  "form_actions": [
+    "https://ope-nai.support"
+  ],
+  "favicon_saved": false,
+  "label": "impersonation"
+}

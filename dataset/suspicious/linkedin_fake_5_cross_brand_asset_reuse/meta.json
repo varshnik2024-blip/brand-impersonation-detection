@@ -1,0 +1,17 @@
+{
+  "brand_impersonated": "linkedin",
+  "visual_source_brand": "amazon",
+  "attack_type": "cross_brand_asset_reuse",
+  "real_domain": "linkedin.com",
+  "domain": "link-edin.support",
+  "url": "https://link-edin.support",
+  "title": "Linkedin Customer Support Login",
+  "visible_text": "Your Linkedin account requires action. Confirm your details below to avoid suspension.",
+  "form_actions": [
+    "https://link-edin.support/s/ref=nb_sb_noss",
+    "https://link-edin.support/get",
+    "https://link-edin.support"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}

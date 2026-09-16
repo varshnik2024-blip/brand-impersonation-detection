@@ -1,0 +1,16 @@
+{
+  "brand_impersonated": "github",
+  "visual_source_brand": "github",
+  "attack_type": "typosquat_visual_clone",
+  "real_domain": "github.com",
+  "domain": "git-hub.site",
+  "url": "https://git-hub.site",
+  "title": "Github Account Update Required",
+  "visible_text": "Github Security Alert: We noticed unusual activity. Please verify your identity to keep your account safe.",
+  "form_actions": [
+    "https://git-hub.site/signup",
+    "https://git-hub.site/signup"
+  ],
+  "favicon_saved": true,
+  "label": "impersonation"
+}
